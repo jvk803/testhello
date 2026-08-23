@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to Jenkins Learning</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1f2937, #334155);
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .card {
+    background: #ffffff;
+    max-width: 720px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    overflow: hidden;
+  }
+  .header {
+    background: #d33833;
+    color: #fff;
+    padding: 32px 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .header .logo {
+    width: 56px;
+    height: 56px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #d33833;
+    font-weight: bold;
+  }
+  .header h1 {
+    font-size: 26px;
+    font-weight: 600;
+  }
+  .header p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 4px;
+  }
+  .content {
+    padding: 32px 40px;
+  }
+  .content h2 {
+    color: #1f2937;
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+  .content p {
+    line-height: 1.6;
+    color: #4b5563;
+    margin-bottom: 20px;
+  }
+  .topics {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .topics li {
+    background: #f8fafc;
+    border-left: 4px solid #d33833;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #334155;
+  }
+  .footer {
+    background: #f1f5f9;
+    padding: 20px 40px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="logo">J</div>
+      <div>
+        <h1>Welcome to Jenkins Learning</h1>
+        <p>Your journey into CI/CD automation starts here</p>
+      </div>
+    </div>
+    <div class="content">
+      <h2>Getting Started</h2>
+      <p>
+        Jenkins is a widely used open-source automation server that helps you build,
+        test, and deploy your applications continuously. This learning path will guide
+        you through the fundamentals and into hands-on CI/CD pipeline setup, including
+        integration with Tomcat and AWS EC2.
+      </p>
+      <h2>What You'll Cover</h2>
+      <ul class="topics">
+        <li>Jenkins installation & setup</li>
+        <li>Freestyle vs Pipeline jobs</li>
+        <li>Jenkinsfile & Pipeline as Code</li>
+        <li>Source control integration (Git)</li>
+        <li>Build triggers & scheduling</li>
+        <li>Deploying to Tomcat</li>
+        <li>Jenkins on AWS EC2</li>
+        <li>Plugins & credentials management</li>
+      </ul>
+      <p>
+        Take it step by step — set up a local or cloud Jenkins instance first, then move
+        on to building a simple pipeline before connecting it to a real deployment target.
+      </p>
+    </div>
+    <div class="footer">
+      Happy Learning &middot; Jenkins CI/CD
+    </div>
+  </div>
+</body>
+</html>
